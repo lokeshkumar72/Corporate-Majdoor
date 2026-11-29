@@ -179,7 +179,6 @@ const HARYANVI_NOTES = [
 ];
 export default function App() {
   const audio = useRef(null);
-  const shouldPlay = useRef(false);
   const themeMenuRef = useRef(null);
   const [theme, setTheme] = useState("corporate");
   const [idx, setIdx] = useState(0);
@@ -220,10 +219,6 @@ export default function App() {
     };
   }, [themeMenuOpen]);
   useEffect(() => {
-    if (shouldPlay.current) audio.current.play().catch(() => {});
-  }, [idx]);
-  useEffect(() => {
-    shouldPlay.current = false;
     audio.current.pause();
     setIdx(0);
     setPos(0);
@@ -285,23 +280,25 @@ export default function App() {
     activeSongs.length > 1 ? activeSongs[(idx + 1) % activeSongs.length] : null;
   const go = (i) => {
     if (activeSongs.length === 0) return;
-    shouldPlay.current = true;
     const nextIndex = (i + activeSongs.length) % activeSongs.length;
+    const player = audio.current;
     if (nextIndex === idx) {
-      audio.current.currentTime = 0;
+      player.currentTime = 0;
       setPos(0);
-      audio.current.play().catch(() => {});
+      player.play().catch(() => {});
       return;
     }
     setPos(0);
     setDur(0);
     setIdx(nextIndex);
+    player.src = activeSongs[nextIndex].src;
+    player.load();
+    player.play().catch(() => {});
   };
   const toggle = () => {
     if (!currentSong) return;
     const a = audio.current;
     if (a.paused) {
-      shouldPlay.current = true;
       a.play().catch(() => {});
     } else a.pause();
   };
@@ -321,7 +318,6 @@ export default function App() {
     const handlers = {
       play: () => {
         if (audio.current?.paused && currentSong) {
-          shouldPlay.current = true;
           audio.current.play().catch(() => {});
         }
       },
