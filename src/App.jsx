@@ -305,6 +305,73 @@ export default function App() {
       a.play().catch(() => {});
     } else a.pause();
   };
+  useEffect(() => {
+    const mediaSession = navigator.mediaSession;
+    if (!mediaSession) return undefined;
+
+    mediaSession.metadata =
+      currentSong && typeof MediaMetadata !== "undefined"
+        ? new MediaMetadata({
+            title: currentSong.title,
+            artist: currentSong.artist ?? "",
+            album: "Corporate Majdoor",
+          })
+        : null;
+
+    const handlers = {
+      play: () => {
+        if (audio.current?.paused && currentSong) {
+          shouldPlay.current = true;
+          audio.current.play().catch(() => {});
+        }
+      },
+      pause: () => audio.current?.pause(),
+      previoustrack: () => go(idx - 1),
+      nexttrack: () => go(idx + 1),
+    };
+    const registeredActions = [];
+
+    Object.entries(handlers).forEach(([action, handler]) => {
+      try {
+        mediaSession.setActionHandler(action, handler);
+        registeredActions.push(action);
+      } catch (error) {
+        if (error.name !== "NotSupportedError") throw error;
+      }
+    });
+
+    return () => {
+      registeredActions.forEach((action) =>
+        mediaSession.setActionHandler(action, null),
+      );
+    };
+  }, [currentSong, idx]);
+  useEffect(() => {
+    if (navigator.mediaSession) {
+      navigator.mediaSession.playbackState = currentSong
+        ? playing
+          ? "playing"
+          : "paused"
+        : "none";
+    }
+  }, [currentSong, playing]);
+  useEffect(() => {
+    const mediaSession = navigator.mediaSession;
+    if (
+      !mediaSession?.setPositionState ||
+      !Number.isFinite(dur) ||
+      dur <= 0 ||
+      !Number.isFinite(pos)
+    ) {
+      return;
+    }
+
+    mediaSession.setPositionState({
+      duration: dur,
+      playbackRate: audio.current.playbackRate,
+      position: Math.min(pos, dur),
+    });
+  }, [dur, pos]);
   const title = (i) => activeSongs[i]?.title ?? "No songs added yet";
 
   return (
