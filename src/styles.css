@@ -136,7 +136,7 @@ h1{font-family:Caveat,cursive;font-size:clamp(52px,10vw,110px);text-shadow:0 4px
 .transport-controls button,.volume-control button{transition:transform .18s ease,background .18s ease}
 .transport-controls button:hover,.volume-control button:hover{transform:translateY(-1px)}
 .transport-controls button:disabled{cursor:not-allowed;opacity:.45}
-.np{grid-area:track;min-width:0;display:flex;flex-direction:column;overflow:hidden}.np b{white-space:nowrap;text-overflow:ellipsis;overflow:hidden}.np small{opacity:.6}
+.np{grid-area:track;min-width:0;display:flex;flex-direction:column;overflow:hidden}.np b{white-space:nowrap;text-overflow:ellipsis;overflow:hidden}.np small{opacity:.6}.np .playback-error{color:#ffd2c5;opacity:1}
 .ctl{grid-area:controls;display:flex;align-items:center;gap:12px}.volume-control,.transport-controls{display:flex;align-items:center;gap:8px}.volume-control{flex:none}.transport-controls{flex:none}.play{background:#ff8a5c;width:46px;height:46px;padding:0;font-size:18px}
 .site-footer{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,2fr) minmax(260px,1fr);gap:20px;max-width:1120px;margin:40px auto 20px;padding:0 20px}
 .theme-bartan .site-footer{margin-top:clamp(260px,48vh,520px)}

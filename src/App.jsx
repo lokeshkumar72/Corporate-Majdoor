@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { flushSync } from "react-dom";
 import { songs } from "./songs.js";
 import { haryanviSongs } from "./haryanvi bangers.js";
 
@@ -183,6 +184,7 @@ export default function App() {
   const [theme, setTheme] = useState("corporate");
   const [idx, setIdx] = useState(0);
   const [playing, setPlaying] = useState(false);
+  const [playbackError, setPlaybackError] = useState("");
   const [pos, setPos] = useState(0);
   const [dur, setDur] = useState(0);
   const [vol, setVol] = useState(70);
@@ -278,6 +280,21 @@ export default function App() {
   const currentSong = activeSongs[idx] ?? null;
   const nextSong =
     activeSongs.length > 1 ? activeSongs[(idx + 1) % activeSongs.length] : null;
+  const startPlayback = (player = audio.current) => {
+    if (!player) return;
+
+    player.play().then(
+      () => setPlaybackError(""),
+      (error) => {
+        console.error("Audio playback failed:", error);
+        setPlaybackError(
+          error.name === "NotAllowedError"
+            ? "Your browser blocked automatic playback. Tap Play to resume."
+            : "Audio could not start. Check your connection and try again.",
+        );
+      },
+    );
+  };
   const go = (i) => {
     if (activeSongs.length === 0) return;
     const nextIndex = (i + activeSongs.length) % activeSongs.length;
@@ -285,21 +302,22 @@ export default function App() {
     if (nextIndex === idx) {
       player.currentTime = 0;
       setPos(0);
-      player.play().catch(() => {});
+      startPlayback(player);
       return;
     }
-    setPos(0);
-    setDur(0);
-    setIdx(nextIndex);
-    player.src = activeSongs[nextIndex].src;
+    flushSync(() => {
+      setPos(0);
+      setDur(0);
+      setIdx(nextIndex);
+    });
     player.load();
-    player.play().catch(() => {});
+    startPlayback(player);
   };
   const toggle = () => {
     if (!currentSong) return;
     const a = audio.current;
     if (a.paused) {
-      a.play().catch(() => {});
+      startPlayback(a);
     } else a.pause();
   };
   useEffect(() => {
@@ -318,7 +336,7 @@ export default function App() {
     const handlers = {
       play: () => {
         if (audio.current?.paused && currentSong) {
-          audio.current.play().catch(() => {});
+          startPlayback();
         }
       },
       pause: () => audio.current?.pause(),
@@ -377,7 +395,10 @@ export default function App() {
         src={currentSong?.src}
         preload="auto"
         muted={muted}
-        onPlay={() => setPlaying(true)}
+        onPlay={() => {
+          setPlaybackError("");
+          setPlaying(true);
+        }}
         onPause={() => setPlaying(false)}
         onTimeUpdate={(e) => setPos(e.target.currentTime)}
         onLoadedMetadata={(e) => setDur(e.target.duration)}
@@ -625,6 +646,11 @@ export default function App() {
                 ? "Add tracks to src/haryanvi bangers.js"
                 : "")}
           </small>
+          {playbackError && (
+            <small className="playback-error" role="status">
+              {playbackError}
+            </small>
+          )}
         </div>
         <div className="ctl">
           <div className="volume-control">
