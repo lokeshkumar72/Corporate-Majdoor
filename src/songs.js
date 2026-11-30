@@ -12,11 +12,6 @@ export const songs = [
     src: "/songs/Kasam Khake Kaho ｜ Dil Hai Tumhaara ｜ Preity Zinta Arjun & Mahima ｜ Alka Yagnik, Kumar Sanu.mp3",
   },
   {
-    title: "Main Agar Saamne",
-    artist: "Abhijeet & Alka Yagnik",
-    src: "/songs/Main Agar Saamne ｜ Raaz ｜ Dino Morea ｜ Bipasha Basu ｜ Abhijeet & Alka Yagnik ｜ Hindi Hit Songs.mp3",
-  },
-  {
     title: "Jaage Jaage ",
     artist: "Sonu Nigam, Alka, Udit",
     src: "/songs/Jaage Jaage ｜ Full Song ｜ Mere Yaar Ki Shaadi Hai ｜ Jimmy Shergill, Sanjana ｜ Sonu Nigam, Alka, Udit.mp3",
