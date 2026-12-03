@@ -132,11 +132,6 @@ export const songs = [
     src: "/songs/Dil Ne Yeh Kaha Hain Dil Se -HD VIDEO SONG ｜ Akshay, Suniel & Shilpa ｜ Dhadkan ｜ Hindi Romantic.mp3",
   },
   {
-    title: "Hum Pyaar Hai Tumhare Dildar Hai Tumhare",
-    artist: "Kumar Sanu ｜ Alka Yagnik",
-    src: "/songs/Hum Pyaar Hai Tumhare Dildar Hai Tumhare ｜ Akshay Kumar ｜ Karisma Kapoor ｜ Kumar Sanu ｜ Alka Yagnik.mp3",
-  },
-  {
     title: "Kaash Koi Ladka Mujhe Pyar Karta  ",
     artist: "Kumar Sanu ｜Alka Yagnik",
     src: "/songs/Kaash Koi Ladka Mujhe Pyar Karta ｜हर एक लड़का या लड़की के दिल की ख़्वाइश ｜Kumar Sanu ｜Alka Yagnik ｜.mp3",
