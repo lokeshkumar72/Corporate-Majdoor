@@ -114,7 +114,7 @@ export const songs = [
   {
     title: "Saajan Saajan Ishq Mein Jab Jee Ghabraya",
     artist: " Alka Yagnik",
-    src: "/songs/Saajan Saajan Ishq Mein Jab Jee Ghabraya｜Dil Ka Rishta ｜Aishwarya Rai, Arjun Rampal,Jaspinder Narula.mp3",
+    src: "/songs/Saajan Saajan ｜ Ishq Mein Jab Jee Ghabraya ｜ Aishwariya Rai ｜ Dil Ka Rishta ｜ Hindi Song.mp3",
   },
   {
     title: "Aksar Is Duniya Mein ",
@@ -323,7 +323,7 @@ export const songs = [
     src: "/songs/Kaho Naa Pyaar Hai - Title Track ｜ Hrithik Roshan & Ameesha Patel ｜ Alka Yagnik & Udit Narayan.mp3",
   },
   {
-    title: "Kitna Pagal Dil Hai 💓 Female Version Full Song ",
+    title: "Kitna Pagal Dil Hai 💓 Female Version ",
     artist: " Alka Yagnik",
     src: "/songs/Kitna Pagal Dil Hai 💓 Female Version Full Song ｜｜ Andaaz 💕 Jo Bhi Yaha Pyar Kare...................mp3",
   },
@@ -446,5 +446,15 @@ export const songs = [
     title: "Zindagi Ban Gaye Ho Tum",
     artist: "Udit Narayan, Alka Yagnik ",
     src: "/songs/Zindagi Ban Gaye Ho Tum (Full 4K Video Song) ｜ Udit Narayan, Alka Yagnik ｜ Kasoor Movie.mp3",
+  },
+  {
+    title: "Mohabbat Dil Ka Sakoon Hai Aitbaar",
+    artist: "Kumar Sanu ｜ Alka Yagnik ｜ Udit Narayan",
+    src: "/songs/Mohabbat Dil Ka Sakoon Hai Aitbaar ｜ Kumar Sanu ｜ Alka Yagnik ｜ Udit Narayan ｜ Hindi Song.mp3",
+  },
+  {
+    title: "Har Kisike Dil Me Ek Ladki Ka Khayal Rehta Hai",
+    artist: "Alka Yagnik ｜ Udit Narayan",
+    src: "/songs/Har Kisike Dil Me Ek Ladki Ka Khayal Rehta Hai - Lyrics {Abhishek, Karishma}Haan Maine Bhi Pyar Kiya.mp3",
   },
 ];
