@@ -33,7 +33,7 @@ export const songs = [
   },
   {
     title: "Hum Pyaar Hai Tumhare Dildar Hai Tumhare",
-    artist: "Akshay Kumar, Karisma Kapoor, Kumar Sanu, Alka Yagnik",
+    artist: "Kumar Sanu, Alka Yagnik",
     src: "/songs/Hum Pyaar Hai Tumhare Dildar Hai Tumhare ｜ Akshay Kumar ｜ Karisma Kapoor ｜ Kumar Sanu ｜ Alka Yagnik.mp3",
   },
   {
@@ -123,7 +123,7 @@ export const songs = [
   },
   {
     title: "Aye Mere Humsafar Full Song ",
-    artist: "｜ Udit N ｜ Alka Y",
+    artist: "Udit N ｜ Alka Y",
     src: "/songs/Aye Mere Humsafar Full Song ｜ Qayamat Se Qayamat Tak ｜ Udit N ｜ Alka Y｜ Aamir Khan, Juhi Chawla.mp3",
   },
   {
@@ -163,7 +163,7 @@ export const songs = [
   },
   {
     title: "Aayega Maza Ab Barsaat Ka ",
-    artist: " Alka Yagnik, Babul Supriyo, Nadeem- Shravan, Sameer Anjaan",
+    artist: " Alka Yagnik, Babul Supriyo",
     src: "/songs/Aayega Maza Ab Barsaat Ka FULL SONG (LYRICS) Alka Yagnik,Babul Supriyo,Nadeem- Shravan,Sameer Anjaan.mp3",
   },
   {
@@ -203,12 +203,12 @@ export const songs = [
   },
   {
     title: "Ring Ring Ringa  ",
-    artist: " Alka Yagnik, Ila Arun, Alisha Chinai, Sanjay Dutt, Madhuri Dixit",
+    artist: " Alka Yagnik",
     src: "/songs/Ring Ring Ringa  ｜ Sanjay D ｜ Madhuri D ｜ Slumdog Millionaire ｜ Alka Y ｜ Ila A ｜ 4K Video ｜🎧HD Audio.mp3",
   },
   {
     title: "Ek Dil Hai  ",
-    artist: "  Alka Yagnik ｜ Kumar Sanu",
+    artist: "Alka Yagnik ｜ Kumar Sanu",
     src: "/songs/Ek Dil Hai - Lyrical ｜ Ek Rishtaa ｜ Akshay Kumar ｜ Karisma Kapoor ｜ Alka Yagnik ｜ Kumar Sanu.mp3",
   },
   {
@@ -453,7 +453,7 @@ export const songs = [
     src: "/songs/Mohabbat Dil Ka Sakoon Hai Aitbaar ｜ Kumar Sanu ｜ Alka Yagnik ｜ Udit Narayan ｜ Hindi Song.mp3",
   },
   {
-    title: "Har Kisike Dil Me Ek Ladki Ka Khayal Rehta Hai",
+    title: "Har Kisike Dil Me Ek Ladki Ka Khayal",
     artist: "Alka Yagnik ｜ Udit Narayan",
     src: "/songs/Har Kisike Dil Me Ek Ladki Ka Khayal Rehta Hai - Lyrics {Abhishek, Karishma}Haan Maine Bhi Pyar Kiya.mp3",
   },
