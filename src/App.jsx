@@ -6,7 +6,7 @@ import { haryanviSongs } from "./haryanvi bangers.js";
 const fmt = (s) =>
   `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
 const DAANT = [
-  "Kaha ho tum?! PPT deck kab tak aayegi?! Client presentation 2 minute me start ho rahi hai!",
+  "Kaha ho tum?! PPT deck par kab tak aayegi?! Client presentation 2 minute me start ho rahi hai!",
   "Ye kya bana diya? Kal tak sab fix chahiye, warna appraisal bhool jao!",
   "Weekend pe kaam nahi karoge toh kab karoge? Just a small ask yaar!",
 ];
