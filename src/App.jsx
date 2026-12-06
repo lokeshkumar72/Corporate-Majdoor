@@ -6,7 +6,7 @@ import { haryanviSongs } from "./haryanvi bangers.js";
 const fmt = (s) =>
   `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
 const DAANT = [
-  "Kaha ho tum?! PPT deck kab aayegi?! Client presentation 2 minute me start ho rahi hai!",
+  "Kaha ho tum?! PPT deck kab tak aayegi?! Client presentation 2 minute me start ho rahi hai!",
   "Ye kya bana diya? Kal tak sab fix chahiye, warna appraisal bhool jao!",
   "Weekend pe kaam nahi karoge toh kab karoge? Just a small ask yaar!",
 ];
@@ -44,7 +44,7 @@ const BARTAN_NOTES = [
 const QUOTES = [
   // DJ ATTITUDE & DESI SWAG
   {
-    hi: "छोरे का नाम सुनते ही, गाम में सन्नाटा छा ज्या सै!",
+    hi: "छोरे का नाम सुनते ही, गाम में सन्नाटा छा ज्या करे!",
     en: "One name, and the entire village goes silent.",
   },
   {
@@ -70,7 +70,7 @@ const QUOTES = [
 
   // GHAZIABAD / MEERUT STYLE RAULA
   {
-    hi: "मेरठ की धरती सै भाई, बातां में भी बारूद सै!",
+    hi: "पश्चिम यूपी की धरती है भाई, बातां में भी बारूद सै!",
     en: "Meerut attitude, explosive words.",
   },
   {
@@ -78,25 +78,25 @@ const QUOTES = [
     en: "Even the DJ turns up the volume.",
   },
   {
-    hi: "छोरे की एंट्री होवे, तो भीड़ अपने आप हट ज्या सै!",
+    hi: "छोरे की एंट्री होवे, तो भीड़ अपने आप हट ज्या करे !",
     en: "The crowd makes way automatically.",
   },
   {
-    hi: "ना कोई दिखावा, ना कोई शोर, अपना नाम ही काफी सै छोरे!",
+    hi: "ना कोई दिखावा, ना कोई शोर, अपना बस नाम ही काफी है छोरे!",
     en: "No show-off, the name says it all.",
   },
   {
-    hi: "गाम के छोरे सैं, दिल में प्यार और आंखां में अंगार!",
+    hi: "गाम के छोरे है, दिल में प्यार और आंखां में अंगार!",
     en: "Village boys, loving hearts and fiery eyes.",
   },
   {
-    hi: "जहां खड़े हो जावें, वहीं माहौल बन ज्या सै!",
+    hi: "हम जहां खड़े हो जावें, वहीं माहौल बन ज्या करे!",
     en: "Where we stand, the party begins.",
   },
 
   // DESI ROMANCE & CHHORI
   {
-    hi: "छोरी तेरी चाल पे तो पूरा गाम फिदा हो रया सै!",
+    hi: "छोरी तेरी चाल पे तो पूरा गाम फिदा हो रया है!",
     en: "The whole village is crushing on your walk.",
   },
   {
@@ -126,7 +126,7 @@ const QUOTES = [
     en: "Village boy dreaming of royalty.",
   },
   {
-    hi: "छोरी बोली धीरे नाच, छोरा बोल्या DJ और तेज कर!",
+    hi: "छोरा बोल्या धीरे नाच, छोरी बोली DJ और तेज कर!",
     en: "She says slow down, he says turn it up.",
   },
   {
@@ -142,13 +142,13 @@ const QUOTES = [
     en: "Uncle had his lassi, now the whole village dances.",
   },
   {
-    hi: "घणी ठंड सै भाई, पर छोरे का डांस गरम सै!",
+    hi: "घणा जाड़ा सै मेरे भाई, पर छोरी का डांस कतई गरम है!",
     en: "Cold weather, hot dance moves.",
   },
 
   // GAAM KA DABANGG
   {
-    hi: "खानदानी ठाठ सैं छोरे, किराये का भौकाल ना!",
+    hi: "खानदानी ठाठ सैं छोरे, किराये का भौकाल कोना!",
     en: "Inherited class, not rented swagger.",
   },
   {
@@ -160,7 +160,7 @@ const QUOTES = [
     en: "Respect the turban, honor your word.",
   },
   {
-    hi: "बोलचाल देसी सै, पर अंदाज नवाबी सै!",
+    hi: "बोलचाल देसी , पर अंदाज नवाबी !",
     en: "Desi language, royal style.",
   },
   {
@@ -168,7 +168,7 @@ const QUOTES = [
     en: "The village itself knows the name.",
   },
   {
-    hi: "पश्चिम यूपी के छोरे, जहां खड़े हों वहीं मेला लग ज्या सै!",
+    hi: "पश्चिम यूपी के छोरे, जहां खड़े हों वहीं मेला लग ज्या करे!",
     en: "West UP boys turn every place into a fair.",
   },
 ];
