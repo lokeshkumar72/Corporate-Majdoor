@@ -457,4 +457,9 @@ export const songs = [
     artist: "Alka Yagnik ｜ Udit Narayan",
     src: "/songs/Har Kisike Dil Me Ek Ladki Ka Khayal Rehta Hai - Lyrics {Abhishek, Karishma}Haan Maine Bhi Pyar Kiya.mp3",
   },
+  {
+    title: "TERE NAAM",
+    artist: "Alka Yagnik 👑",
+    src: "/songs/TERE NAAM.mp3",
+  },
 ];
