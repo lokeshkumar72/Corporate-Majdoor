@@ -118,7 +118,7 @@ export const songs = [
   },
   {
     title: "Aksar Is Duniya Mein ",
-    artist: " Alka Yagnik",
+    artist: " Alka Yagnik👑",
     src: "/songs/Aksar Is Duniya Mein - 4K Video Song ｜ Dhadkan ｜ Akshay Kumar ｜ Suniel Shetty ｜ Mahima Chaudhary.mp3",
   },
   {
@@ -288,7 +288,7 @@ export const songs = [
   },
   {
     title: "Aaye Ho Meri Zindagi Mein",
-    artist: " Alka Yagnik",
+    artist: " Alka Yagnik👑",
     src: "/songs/Aaye Ho Meri Zindagi Mein ｜ ALKA YAGNIK ｜ Raja Hindustani ｜ 1996.mp3",
   },
   {
@@ -461,5 +461,10 @@ export const songs = [
     title: "TERE NAAM",
     artist: "Alka Yagnik 👑",
     src: "/songs/TERE NAAM.mp3",
+  },
+  {
+    title: "Haare Haare Hum To Dil Se Haare",
+    artist: "Alka Yagnik ｜ Udit Narayan",
+    src: "/songs/Haare Haare (Hum To Dil Se Haare) HD - Josh 2000 - Aishwarya Rai - Fresh Music HD.mp3",
   },
 ];
