@@ -468,12 +468,12 @@ export const songs = [
     src: "/songs/Haare Haare (Hum To Dil Se Haare) HD - Josh 2000 - Aishwarya Rai - Fresh Music HD.mp3",
   },
   {
-    title: "KAISE TUMHE BATAU MERA DIL HAI BEKARAR",
+    title: "KAISE TUMHE BATAU MERA DIL HAI",
     artist: "Alka Yagnik 👑 ｜ Udit Narayan",
     src: "/songs/KAISE TUMHE.mp3",
   },
   {
-    title: "Jab Se Dekha Tumhe Hum To Khoye Khoye Rehte Hain ",
+    title: "Jab Se Dekha Tumhe Hum To Khoye",
     artist: "Kumar Sanu, Alka Yagnik 👑 ",
     src: "/songs/Jab Se Dekha Tumhe Hum To Khoye Khoye Rehte Hain ｜ Kumar Sanu, Alka Yagnik ｜ Hindi Song.mp3",
   },
@@ -488,7 +488,7 @@ export const songs = [
     src: "/songs/Teri Adaon Pe Marta Hoon ｜ Kumar Sanu ｜ Alka Yagnik ｜ HD video song.mp3",
   },
   {
-    title: "Main Chahta Hoon Tujhko Dil-O-Jaan Ki Tarah",
+    title: "Main Chahta Hoon Tujhko Dil-O-Jaan",
     artist: "Abhijeet, Alka Yagnik 👑",
     src: "/songs/Main Chahta Hoon Tujhko Dil-O-Jaan Ki Tarah (HD) ｜ Pyaar Zindagi Hai (2001) ｜ Abhijeet, Alka Yagnik.mp3",
   },
