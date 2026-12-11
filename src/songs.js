@@ -488,7 +488,7 @@ export const songs = [
     src: "/songs/Teri Adaon Pe Marta Hoon ｜ Kumar Sanu ｜ Alka Yagnik ｜ HD video song.mp3",
   },
   {
-    title: "Haare Haare Hum To Dil Se Haare",
+    title: "Main Chahta Hoon Tujhko Dil-O-Jaan Ki Tarah",
     artist: "Abhijeet, Alka Yagnik 👑",
     src: "/songs/Main Chahta Hoon Tujhko Dil-O-Jaan Ki Tarah (HD) ｜ Pyaar Zindagi Hai (2001) ｜ Abhijeet, Alka Yagnik.mp3",
   },
