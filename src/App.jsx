@@ -9,6 +9,7 @@ const DAANT = [
   "Kaha ho tum?! PPT deck par kab tak aayegi?! Client presentation 2 minute me start ho rahi hai!",
   "Ye kya bana diya? Kal tak sab fix chahiye, warna appraisal bhool jao!",
   "Weekend pe kaam nahi karoge toh kab karoge? Just a small ask yaar!",
+  "Last warning hai! Agli baar late hue toh meeting mein tumhe se screen share karwaunga!",
 ];
 const NOTES = [
   "Nodding like I understand everything",
