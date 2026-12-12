@@ -473,7 +473,7 @@ export const songs = [
     src: "/songs/KAISE TUMHE.mp3",
   },
   {
-    title: "Jab Se Dekha Tumhe Hum To Khoye",
+    title: "Jab Se Dekha Tumko Hum To Khoye",
     artist: "Kumar Sanu, Alka Yagnik 👑 ",
     src: "/songs/Jab Se Dekha Tumhe Hum To Khoye Khoye Rehte Hain ｜ Kumar Sanu, Alka Yagnik ｜ Hindi Song.mp3",
   },
@@ -488,7 +488,7 @@ export const songs = [
     src: "/songs/Teri Adaon Pe Marta Hoon ｜ Kumar Sanu ｜ Alka Yagnik ｜ HD video song.mp3",
   },
   {
-    title: "Main Chahta Hoon Tujhko Dil-O-Jaan",
+    title: "Sau Rab Di",
     artist: "Abhijeet, Alka Yagnik 👑",
     src: "/songs/Main Chahta Hoon Tujhko Dil-O-Jaan Ki Tarah (HD) ｜ Pyaar Zindagi Hai (2001) ｜ Abhijeet, Alka Yagnik.mp3",
   },
