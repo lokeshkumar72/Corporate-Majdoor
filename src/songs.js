@@ -498,7 +498,7 @@ export const songs = [
     src: "/songs/Yeh Chand Koi Deewana Hai ｜ Lyrical Video ｜ Chhupa Rustam ｜ Subscribe Channel For More Songs 👈.mp3",
   },
   {
-    title: "Sau Rab Di",
+    title: "Hum To Deewane Hue Yaar",
     artist: "Abhijeet Bhattacharya, Alka Yagnik 👑",
     src: "/songs/Hum To Deewane Hue Yaar - Alka Yagnik Abhijeet Bhattacharya.mp3",
   },
