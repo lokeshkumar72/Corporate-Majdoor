@@ -492,4 +492,14 @@ export const songs = [
     artist: "Abhijeet, Alka Yagnik 👑",
     src: "/songs/Main Chahta Hoon Tujhko Dil-O-Jaan Ki Tarah (HD) ｜ Pyaar Zindagi Hai (2001) ｜ Abhijeet, Alka Yagnik.mp3",
   },
+  {
+    title: "Yeh Chand Koi Deewana Hai",
+    artist: "Alka Yagnik 👑",
+    src: "/songs/Yeh Chand Koi Deewana Hai ｜ Lyrical Video ｜ Chhupa Rustam ｜ Subscribe Channel For More Songs 👈.mp3",
+  },
+  {
+    title: "Sau Rab Di",
+    artist: "Abhijeet Bhattacharya, Alka Yagnik 👑",
+    src: "/songs/Hum To Deewane Hue Yaar - Alka Yagnik Abhijeet Bhattacharya.mp3",
+  },
 ];
