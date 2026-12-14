@@ -37,7 +37,7 @@ export const songs = [
     src: "/songs/Hum Pyaar Hai Tumhare Dildar Hai Tumhare ｜ Akshay Kumar ｜ Karisma Kapoor ｜ Kumar Sanu ｜ Alka Yagnik.mp3",
   },
   {
-    title: "Lyrical： Hamein Tumse Hua Hai Pyar",
+    title: "Hamein Tumse Hua Hai Pyar💕",
     artist: "Alka Yagnik 👑, Udit Narayan",
     src: "/songs/Lyrical： Hamein Tumse Hua Hai Pyar ｜Alka Y｜Udit N｜Anu Malik｜Sameer｜Akshay Kumar,Divya Khosla Kumar.mp3",
   },
@@ -297,7 +297,7 @@ export const songs = [
     src: "/songs/Agar Tum Saath Ho ｜ Tamasha ｜ Alka Yagnik Arijit Singh ｜ Lyrics Song.mp3",
   },
   {
-    title: "Aisa Deewana Hua Hai Ye Dil Aapke Pyar Mein ",
+    title: "Aisa Deewana Hua Hai Ye Dil 💕 ",
     artist: "Sonu Nigam, Alka Yagnik 👑",
     src: "/songs/Aisa Deewana Hua Hai Ye Dil Aapke Pyar Mein Song ｜ Dil Maange More ｜ Sonu Nigam, AlkaYagnik ｜ 90's.mp3",
   },
@@ -493,7 +493,7 @@ export const songs = [
     src: "/songs/Main Chahta Hoon Tujhko Dil-O-Jaan Ki Tarah (HD) ｜ Pyaar Zindagi Hai (2001) ｜ Abhijeet, Alka Yagnik.mp3",
   },
   {
-    title: "Yeh Chand Koi Deewana Hai",
+    title: "Yeh Chand 🌙 Koi Deewana Hai",
     artist: "Alka Yagnik 👑",
     src: "/songs/Yeh Chand Koi Deewana Hai ｜ Lyrical Video ｜ Chhupa Rustam ｜ Subscribe Channel For More Songs 👈.mp3",
   },
@@ -501,5 +501,15 @@ export const songs = [
     title: "Hum To Deewane Hue Yaar",
     artist: "Abhijeet Bhattacharya, Alka Yagnik 👑",
     src: "/songs/Hum To Deewane Hue Yaar - Alka Yagnik Abhijeet Bhattacharya.mp3",
+  },
+  {
+    title: "Tauba Tumhare Ye Ishare",
+    artist: "Abhijeet Bhattacharya, Alka Yagnik 👑",
+    src: "/songs/Tauba Tumhare Ye Ishare (Full Song) 8K ｜ Shah Rukh Khan, Rani M ｜ Chalte Chalte ｜ Abhijeet, Alka Y.mp3",
+  },
+  {
+    title: "Hai Dil 💕",
+    artist: "Kumar Sanu, Alka Yagnik 👑",
+    src: "/songs/Hai Dil Full Video - Dil Ka Rishta ｜ Arjun Rampal & Aishwarya Rai ｜ Alka Yagnik & Kumar Sanu.mp3",
   },
 ];
