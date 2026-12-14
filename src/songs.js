@@ -1,7 +1,7 @@
 // ADD SONGS HERE: put the .mp3 in public/songs/ and add one line below.
 export const songs = [
   {
-    title: "Hamne Tumko Dil Ye De Diya",
+    title: "Hamne Tumko Dil ❤️ Ye De Diya",
     artist: "Alka Yagnik👑 ,Babul Supriyo ",
     src: "/songs/Hamne Tumko Dil Ye De Diya - Full Video ｜ Dino, Bipasha ｜ Alka Yagnik,Babul Supriyo ｜ Gunaah.mp3",
   },
@@ -37,7 +37,7 @@ export const songs = [
     src: "/songs/Hum Pyaar Hai Tumhare Dildar Hai Tumhare ｜ Akshay Kumar ｜ Karisma Kapoor ｜ Kumar Sanu ｜ Alka Yagnik.mp3",
   },
   {
-    title: "Hamein Tumse Hua Hai Pyar💕",
+    title: "Hamein Tumse Hua Hai Pyar❤️",
     artist: "Alka Yagnik 👑, Udit Narayan",
     src: "/songs/Lyrical： Hamein Tumse Hua Hai Pyar ｜Alka Y｜Udit N｜Anu Malik｜Sameer｜Akshay Kumar,Divya Khosla Kumar.mp3",
   },
@@ -102,7 +102,7 @@ export const songs = [
     src: "/songs/Tham ke Baras (HD) - Mere Mehboob - Alka Yagnik - Popular Love Song.mp3",
   },
   {
-    title: "Yeh Dil Aashiqana ",
+    title: "Yeh Dil❤️ Aashiqana ",
     artist: "Kumar Sanu, Alka Yagnik 👑",
     src: "/songs/Yeh Dil Aashiqana ｜ Kumar Sanu ｜ Alka Yagnik ｜ Nadeem-Shravan ｜ 90's Romantic Song.mp3",
   },
@@ -297,7 +297,7 @@ export const songs = [
     src: "/songs/Agar Tum Saath Ho ｜ Tamasha ｜ Alka Yagnik Arijit Singh ｜ Lyrics Song.mp3",
   },
   {
-    title: "Aisa Deewana Hua Hai Ye Dil 💕 ",
+    title: "Aisa Deewana Hua Hai Ye Dil❤️ ",
     artist: "Sonu Nigam, Alka Yagnik 👑",
     src: "/songs/Aisa Deewana Hua Hai Ye Dil Aapke Pyar Mein Song ｜ Dil Maange More ｜ Sonu Nigam, AlkaYagnik ｜ 90's.mp3",
   },
@@ -508,7 +508,7 @@ export const songs = [
     src: "/songs/Tauba Tumhare Ye Ishare (Full Song) 8K ｜ Shah Rukh Khan, Rani M ｜ Chalte Chalte ｜ Abhijeet, Alka Y.mp3",
   },
   {
-    title: "Hai Dil 💕",
+    title: "Hai Dil❤️",
     artist: "Kumar Sanu, Alka Yagnik 👑",
     src: "/songs/Hai Dil Full Video - Dil Ka Rishta ｜ Arjun Rampal & Aishwarya Rai ｜ Alka Yagnik & Kumar Sanu.mp3",
   },
